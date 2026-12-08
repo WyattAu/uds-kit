@@ -1,10 +1,10 @@
 # uds-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Timeout-aware Unix domain socket connect/read/write helpers for Tokio: transport-only, protocol-agnostic. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [uds-kit](https://docs.rs/uds-kit): v?, 
+- [uds-kit](https://docs.rs/uds-kit): v1.0.0, Timeout-aware Unix domain socket connect/read/write helpers for Tokio: transport-only, protocol-agnostic
 
 ## Docs
 
