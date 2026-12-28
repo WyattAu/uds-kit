@@ -27,3 +27,16 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Crate overview and usage | `README.md` |
+| Requirements | `REQUIREMENTS.md` |
+| Threat model | `THREAT-MODEL.md` |
+| Pattern adoption record | `PATTERN_ADOPTION.md` |
+| Crate manifest | `Cargo.toml` |
+| Public surface | `src/lib.rs` |
+| Error taxonomy | `src/error.rs` |
+| Integration tests | `tests/connect.rs`, `tests/stream.rs` |
